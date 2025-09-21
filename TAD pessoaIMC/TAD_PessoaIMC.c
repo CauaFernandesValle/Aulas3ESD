@@ -149,7 +149,6 @@ void pessoa_exibe(Pessoa* p){
 
     pessoa_acessa(p, nome, tamNome+1, &altura, &peso);
 
-
     printf("\n\nnome: %s \naltura: %.2fm \npeso: %.2fkg \n\n", nome, altura, peso);
 
     free(nome);
